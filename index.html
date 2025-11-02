@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EVM Result Display</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f6fafd; }
+    .container { max-width: 500px; margin: 60px auto; padding: 40px; background: #fff; border-radius: 8px; box-shadow: 0 0 8px #ddd; }
+    h2 { color: #2196F3; }
+    .candidate { font-size: 1.2em; margin-bottom: 18px; }
+    .votes { color: #555; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h2>Voting Results</h2>
+  <div class="candidate">
+    <b>Candidate A:</b> <span id="a_votes" class="votes">0</span>
+  </div>
+  <div class="candidate">
+    <b>Candidate B:</b> <span id="b_votes" class="votes">0</span>
+  </div>
+  <div class="candidate">
+    <b>Candidate C:</b> <span id="c_votes" class="votes">0</span>
+  </div>
+</div>
+<script>
+  document.getElementById("a_votes").innerText = 5;
+  document.getElementById("b_votes").innerText = 8;
+  document.getElementById("c_votes").innerText = 12;
+</script>
+</body>
+</html>
